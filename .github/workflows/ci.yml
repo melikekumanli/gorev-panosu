@@ -36,7 +36,7 @@ jobs:
 
       - name: Build application
         run: npm run build
-              - name: Build Docker image
+      - name: Build Docker image
         run: docker build -t gorev-panosu:ci .
 
       - name: Start container
