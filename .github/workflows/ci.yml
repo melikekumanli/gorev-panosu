@@ -49,7 +49,7 @@ jobs:
       - name: Check container HTTP responses
         run: |
           curl --fail --silent --show-error \
-            --retry 10 --retry-delay 2 --retry-connrefused \
+            --retry 10 --retry-delay 2 --retry-all-errors \
             --connect-timeout 2 --max-time 5 \
             http://127.0.0.1:8080/health \
             -o /tmp/health.txt
