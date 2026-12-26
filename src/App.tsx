@@ -133,7 +133,7 @@ function App() {
       <header className="page-header">
         <span className="eyebrow">CI/CD ÖĞRENME PROJESİ</span>
         <h1>Görev Panosu</h1>
-        <p>Küçük adımlar, tamamlanan işler.</p>
+        <p>İlk Otomatik Yayınım.</p>
       </header>
 
       <section className="card" aria-labelledby="add-heading">
